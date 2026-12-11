@@ -41,9 +41,22 @@ const priceNoteIds = new Set([
   'bedsure-satin-pillowcases-queen-set-review-b0bsnhvw5q',
 ]);
 const showPriceNote =
+  Boolean(data.priceBox) ||
   priceNoteIds.has(entry.id) ||
   /\$\s?\d|\bunder\s+\$/i.test(
-    [data.title, data.hook, data.shortVerdict, data.description, entry.body ?? ''].filter(Boolean).join('\n'),
+    [
+      data.title,
+      data.hook,
+      data.hookSupport,
+      data.shortVerdict,
+      data.description,
+      data.intro,
+      data.whyLead,
+      data.priceBox,
+      entry.body ?? '',
+    ]
+      .filter(Boolean)
+      .join('\n'),
   );
 // Only a positive sourced buyer line belongs next to the buy button.
 // Leak, break, and scratch comments stay in Skip it if and the limits section.
@@ -116,6 +129,14 @@ const jsonLd = reviewPageJsonLd({
           {data.eyebrow && <p class="gift-eyebrow">{data.eyebrow}</p>}
           <h1 id="hook-title">{data.hook}</h1>
           <p class="verdict">{data.shortVerdict}</p>
+          {data.intro && (
+            <div class="hook-intro">
+              {data.intro
+                .trim()
+                .split(/\n\n+/)
+                .map((paragraph) => <p>{paragraph}</p>)}
+            </div>
+          )}
         </div>
 
         <div class="hook-visual">
@@ -155,9 +176,13 @@ const jsonLd = reviewPageJsonLd({
       <div class="meat-intro">
         <h2 id="meat-title" class="meat-heading">Why it helps in real life</h2>
         <p class="meat-lead">
-          {data.angle === 'time' && 'On a normal day, this is where you get some of that time back.'}
-          {data.angle === 'convenience' && 'This is how the job gets easier, and why that matters.'}
-          {data.angle === 'incident' && 'This is how it helps you avoid the mess that usually shows up.'}
+          {data.whyLead
+            ? data.whyLead
+            : data.angle === 'time'
+              ? 'On a normal day, this is where you get some of that time back.'
+              : data.angle === 'convenience'
+                ? 'This is how the job gets easier, and why that matters.'
+                : 'This is how it helps you avoid the mess that usually shows up.'}
         </p>
         <ol class="why-helps">
           {data.whyHelps.map((point) => <li>{point}</li>)}
@@ -202,11 +227,18 @@ const jsonLd = reviewPageJsonLd({
       <div class="cta-panel">
         <div>
           <h2 id="cta-title">Want to see the price?</h2>
-          <p>
-            {data.angle === 'time' && 'If saving time on this chore matters, check today’s price on Amazon.'}
-            {data.angle === 'convenience' && 'If you want the easier version of this job, check today’s price on Amazon.'}
-            {data.angle === 'incident' && 'If you want to skip the usual mess, check today’s price on Amazon.'}
-          </p>
+          {data.priceBox ? (
+            data.priceBox
+              .trim()
+              .split(/\n\n+/)
+              .map((paragraph) => <p>{paragraph}</p>)
+          ) : (
+            <p>
+              {data.angle === 'time' && 'If saving time on this chore matters, check today’s price on Amazon.'}
+              {data.angle === 'convenience' && 'If you want the easier version of this job, check today’s price on Amazon.'}
+              {data.angle === 'incident' && 'If you want to skip the usual mess, check today’s price on Amazon.'}
+            </p>
+          )}
         </div>
         <a
           id="footer-cta"
@@ -385,6 +417,16 @@ const jsonLd = reviewPageJsonLd({
     font-size: 1.02rem;
     line-height: 1.4;
   }
+  .hook-intro {
+    margin-top: 12px;
+    max-width: 40rem;
+  }
+  .hook-intro p {
+    margin: 0 0 0.75em;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  .hook-intro p:last-child { margin-bottom: 0; }
   .gift-subline {
     margin: 0 0 14px;
     max-width: 36rem;

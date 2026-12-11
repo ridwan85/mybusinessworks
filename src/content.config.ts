@@ -47,6 +47,12 @@ const reviews = defineCollection({
         // angle focuses the promise on time, convenience, or avoiding a real-life incident.
         hook: z.string().min(1),
         hookSupport: z.string().min(1),
+        /** Opening under the H1. Paragraphs are separated by a blank line. */
+        intro: z.string().min(1).optional(),
+        /** Replaces the stock "why it helps" lead when the review has one. */
+        whyLead: z.string().min(1).optional(),
+        /** Closing price box above the footer button. */
+        priceBox: z.string().min(1).optional(),
         // Optional pin-style lines. Used when a review should echo its Pinterest headline treatment.
         eyebrow: z.string().min(1).optional(),
         subline: z.string().min(1).optional(),

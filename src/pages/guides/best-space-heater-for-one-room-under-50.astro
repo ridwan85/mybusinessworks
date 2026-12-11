@@ -2,65 +2,131 @@
 import Base from '../../layouts/Base.astro';
 import GuideHero from '../../components/GuideHero.astro';
 import GuideTable from '../../components/GuideTable.astro';
+import '../../styles/guides.css';
 
-const dreo = 'https://www.amazon.com/dp/B0C6FCKQML?tag=dailyvirald06-20';
-const throwUrl = 'https://www.amazon.com/dp/B0BZR6YBHK?tag=dailyvirald06-20';
-const hero = '/images/reviews/b0c6fckqml/desk-morning.jpg';
+const primary = "https://www.amazon.com/dp/B0C6FCKQML?tag=dailyvirald06-20";
 const rows = [
     {
-        name: 'Dreo heater, Gold HSH006',
-        href: dreo,
-        image: hero,
-        alt: 'Gold Dreo heater on the floor beside a desk on a cold morning.',
-        goodWhen: 'One bedroom or small office feels cold, and the rest of the house is fine.',
-        limit: 'The claim is about 200 square feet. It does not turn side to side, and it needs a wall outlet.',
+        name: "Dreo heater, Gold HSH006",
+        href: "https://www.amazon.com/dp/B0C6FCKQML?tag=dailyvirald06-20",
+        image: "/images/reviews/b0c6fckqml/desk-morning.jpg",
+        alt: "Gold Dreo heater on the floor beside a desk on a cold morning.",
+        goodWhen: "One bedroom or small office feels cold, and the rest of the house is fine.",
+        limit: "The claim is about 200 square feet. It doesn't turn side to side, and it needs a wall outlet.",
     },
     {
-        name: 'Bedsure heated throw',
-        href: throwUrl,
-        image: '/images/reviews/b0bzr6ybhk/couch-cozy.jpg',
-        alt: 'A folded grey heated throw, with the soft side and the fuzzy side showing.',
-        goodWhen: 'You want heat on your lap or shoulders, not in the air.',
-        limit: 'It is 50 by 60 inches, so it covers a person, not a room.',
+        name: "Bedsure heated throw",
+        href: "https://www.amazon.com/dp/B0BZR6YBHK?tag=dailyvirald06-20",
+        image: "/images/reviews/b0bzr6ybhk/couch-cozy.jpg",
+        alt: "A folded grey heated throw, with the soft side and the fuzzy side showing.",
+        goodWhen: "You want warmth on your lap or shoulders, not in the air.",
+        limit: "At 50 by 60 inches, it covers one person, not a room.",
     },
 ];
 ---
 
-<Base
-    title="Best space heater for one room under $50"
-    description="A corded Dreo heater for one bedroom, compared with a heated throw if you only need warmth on you. Prices move."
->
-    <nav class="crumb" aria-label="Breadcrumb">
-        <a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">One-room heater</span>
-    </nav>
-    <h1>Best space heater for one room under $50</h1>
-    <GuideHero src={hero} alt="Gold Dreo heater on the floor beside a desk on a cold morning." />
-    <p>The bedroom stays cold, but heating every room feels wasteful. You want the air in one space warmer, and you want today's price to still make sense as a modest gift.</p>
-    <p><strong>Our pick:</strong> the Dreo Gold HSH006, if the room is about one bedroom. It is a corded 1500W ceramic tower. The claim is about 200 square feet. It does not turn from side to side, so you point it, then use the remote.</p>
-    <p class="notice">Price at the time of writing. Check Amazon for today's price. "Under $50" only counts if Amazon still shows that.</p>
-    <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
-    <p>
-        <a class="cta-amazon" href={dreo} rel="sponsored nofollow">See today's price for the Dreo heater</a>
-    </p>
-    <GuideTable rows={rows} />
-    <h2>Why the throw is the other choice</h2>
-    <p>
-        The <a href="/reviews/bedsure-heated-blanket-throw-review-b0bzr6ybhk/">Bedsure heated throw</a> has six heat levels and an 8-hour shutoff. It warms a person. It does not warm the room. Read the
-        <a href="/reviews/dreo-space-heater-review-gift-ideas-under-50-b0c6fckqml/">Dreo review</a> if you need the safety lines, including no extension cord.
-    </p>
+<Base title="Best Space Heater for One Room Under $50 | My Business Work" description="Is one bedroom cold while the rest of the house is fine? We compare the Dreo HSH006 heater with a Bedsure heated throw, and what to know first.">
+    <article class="guide">
+        <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">One-room heater</span>
+        </nav>
+        <h1>Best Space Heater for One Room Under $50</h1>
+        <p class="subtitle">One cold bedroom, a modest budget. Here's the heater we'd pick, and the alternative if you only need warmth on you.</p>
+        <GuideHero src="/images/reviews/b0c6fckqml/desk-morning.jpg" alt="Gold Dreo heater on the floor beside a desk on a cold morning." />
+        <section>
+          <p>One cold bedroom shouldn't mean heating the whole house. So what's the simplest way to warm just the room you're in?</p>
+          <p>Our pick is the Dreo HSH006 in gold. It's a tall, plug-in ceramic heater made for one room. The brand claims it warms about 200 square feet, and it comes with a remote, so you can change the heat without getting out of bed.</p>
+          <p>One thing to know: it doesn't turn from side to side, so you point it where you want the heat. And "under $50" only counts if Amazon still shows that price today.</p>
+          <p><a class="cta-amazon" href={primary} rel="sponsored nofollow">See today's price for the Dreo heater</a></p>
+          <p class="notice">Price at the time of writing. Check Amazon for today's price.</p>
+          <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
+        </section>
+        <section>
+          <h2>Our pick: Dreo HSH006</h2>
+          <p>A heater makes sense when one room is cold and the rest of the house is fine. You warm the space you're using and leave the others alone.</p>
+          <ul>
+            <li><strong>Made for one room.</strong> The brand claims about 200 square feet, which is roughly one bedroom or a small office.</li>
+            <li><strong>Easy to control.</strong> It comes with a remote and a timer, so you can adjust it from the couch or bed.</li>
+            <li><strong>Plug-in and simple.</strong> It uses a normal wall outlet. No installation.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>The alternative: Bedsure heated throw</h2>
+          <p>Sometimes the room isn't the problem. You just want to feel warm. The Bedsure heated throw warms you, not the air, so it's a good fit for a couch or a desk.</p>
+          <ul>
+            <li><strong>Heat right where you sit.</strong> It has six heat levels.</li>
+            <li><strong>Turns itself off.</strong> There's an 8-hour auto shutoff.</li>
+            <li><strong>Size.</strong> It measures 50 by 60 inches, so it covers one person, not a room.</li>
+          </ul>
+        </section>
+        <h2>How they compare</h2>
+        <GuideTable rows={rows} />
+        <section class="panel panel-buy">
+          <h2>Buy the Dreo heater if</h2>
+          <ul>
+            <li>Buy it if one room is cold and you don't want to heat the whole house.</li>
+            <li>Buy it if you want a remote and a timer, so you can change the heat without getting up.</li>
+            <li>Buy it if you'd like a useful winter gift with no size to guess.</li>
+          </ul>
+        </section>
+        <section class="panel panel-skip">
+          <h2>Skip the Dreo heater if</h2>
+          <ul>
+            <li>Skip it if you need to heat a big open living room. It's made for about 200 square feet.</li>
+            <li>Skip it if you want the heater to turn from side to side. This one stays pointed one way.</li>
+            <li>Skip it if the only way to plug it in is an extension cord. It needs a wall outlet.</li>
+          </ul>
+        </section>
+        <section class="panel panel-buy">
+          <h2>Buy the Bedsure throw if</h2>
+          <ul>
+            <li>Buy it if you only want to warm yourself on the couch or at a desk.</li>
+            <li>Buy it if you'd rather not heat the air at all.</li>
+          </ul>
+        </section>
+        <section class="panel panel-skip">
+          <h2>Skip the Bedsure throw if</h2>
+          <ul>
+            <li>Skip it if the whole room is cold. It warms one person, not the room.</li>
+            <li>Skip it if there's no outlet near where you sit. It has to be plugged in.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Important considerations</h2>
+          <h3>Plug the heater straight into the wall.</h3>
+          <p>Don't use an extension cord or a power strip with the Dreo heater. It uses 1500 watts, which is a lot of power.</p>
+          <h3>Use it indoors only.</h3>
+          <p>Don't set it on a bed or a soft chair, where the vents could get blocked.</p>
+          <h3>It won't replace your main heating.</h3>
+          <p>It's made for one room, not a whole home.</p>
+          <h3>The "under $50" price can change.</h3>
+          <p>We don't show prices here. Check Amazon for today's price before you decide.</p>
+          <h3>The throw shuts off after 8 hours.</h3>
+          <p>If you want more heat on a long night, you have to turn it back on.</p>
+        </section>
+        <section>
+          <h2>FAQ</h2>
+          <h3>What's the best space heater for one room under $50?</h3>
+          <p>Yes, the Dreo HSH006 is our pick for one bedroom or a small office, as long as Amazon still shows a price under $50.</p>
+          <h3>Will it heat my whole apartment?</h3>
+          <p>No. The brand claims it warms about 200 square feet, which is about one bedroom or a small office.</p>
+          <h3>Can I use an extension cord?</h3>
+          <p>No. It should go straight into a wall outlet. Don't use a power strip either.</p>
+          <h3>Does the Dreo heater turn from side to side?</h3>
+          <p>No. You point it where you want the heat, then use the remote.</p>
+          <h3>Is the heated throw a good alternative?</h3>
+          <p>Yes, if you only want to feel warm. It warms you, not the room.</p>
+        </section>
+        <section>
+          <h2>Bottom line</h2>
+          <p>For one cold bedroom, the Dreo HSH006 is a simple, practical way to add warmth without heating the whole house. If you just want to feel cozy on the couch, the Bedsure heated throw does that instead.</p>
+          <p>Read our full <a href="/reviews/dreo-space-heater-review-gift-ideas-under-50-b0c6fckqml/">Dreo review</a> and <a href="/reviews/bedsure-heated-blanket-throw-review-b0bzr6ybhk/">Bedsure review</a> before you decide, and check today's price on Amazon.</p>
+        </section>
+        <section class="price-box">
+          <h2>Check today's price</h2>
+          <p>If one cold room is your problem, check today's price on Amazon.</p>
+          <p><a class="cta-amazon" href={primary} rel="sponsored nofollow">See today's price for the Dreo heater</a></p>
+          <p class="notice">Price at the time of writing. Check Amazon for today's price.</p>
+        </section>
+    </article>
 </Base>
-
-<style>
-    .crumb { color: var(--muted); font-size: 0.92rem; margin-bottom: 12px; }
-    .crumb a { color: var(--muted); }
-    .cta-amazon {
-        display: inline-block;
-        background: var(--amazon);
-        color: var(--amazon-ink);
-        font-weight: 700;
-        text-decoration: none;
-        border-radius: 8px;
-        padding: 12px 16px;
-        margin: 8px 0 18px;
-    }
-</style>

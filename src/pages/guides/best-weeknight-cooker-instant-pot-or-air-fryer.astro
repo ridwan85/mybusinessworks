@@ -2,65 +2,133 @@
 import Base from '../../layouts/Base.astro';
 import GuideHero from '../../components/GuideHero.astro';
 import GuideTable from '../../components/GuideTable.astro';
+import '../../styles/guides.css';
 
-const pot = 'https://www.amazon.com/dp/B00FLYWNYQ?tag=dailyvirald06-20';
-const fryer = 'https://www.amazon.com/dp/B0H87WV6N4?tag=dailyvirald06-20';
-const hero = '/images/reviews/b00flywnyq/weeknight-soup.jpg';
+const primary = "https://www.amazon.com/dp/B00FLYWNYQ?tag=dailyvirald06-20";
 const rows = [
     {
-        name: 'Instant Pot Duo, 6 qt',
-        href: pot,
-        image: hero,
-        alt: 'The Instant Pot on the counter beside a bowl of soup.',
-        goodWhen: 'You walk in tired and dinner is still a pot of food: soup, beans, rice, or a slow cook.',
-        limit: 'It takes counter space. Quick release sends out hot steam, so keep your hands clear.',
+        name: "Instant Pot Duo, 6 qt",
+        href: "https://www.amazon.com/dp/B00FLYWNYQ?tag=dailyvirald06-20",
+        image: "/images/reviews/b00flywnyq/weeknight-soup.jpg",
+        alt: "The Instant Pot on the counter beside a bowl of soup.",
+        goodWhen: "You walk in tired and dinner is a one-pot meal, like soup, beans, rice, or something slow cooked.",
+        limit: "It takes up counter space. When you let the pressure out fast, hot steam shoots out, so keep your hands away.",
     },
     {
-        name: 'Ninja Air Fryer Pro, 5 qt',
-        href: fryer,
-        image: '/images/reviews/b0h87wv6n4/crispy-fries.jpg',
-        alt: 'The Ninja air fryer basket is open, with fries ready to plate.',
-        goodWhen: 'You want fries, chicken, or vegetables crisp without waiting on a cold oven.',
-        limit: 'A big family may need two batches. It is not the same texture as a deep fryer.',
+        name: "Ninja Air Fryer Pro, 5 qt",
+        href: "https://www.amazon.com/dp/B0H87WV6N4?tag=dailyvirald06-20",
+        image: "/images/reviews/b0h87wv6n4/crispy-fries.jpg",
+        alt: "The cream Ninja air fryer basket is open, with fries ready to plate.",
+        goodWhen: "You want fries, chicken, or vegetables crisp without waiting for a cold oven.",
+        limit: "A big family may need two batches. It's crisp, but not the same as deep-fried.",
     },
 ];
 ---
 
-<Base
-    title="Best weeknight cooker: Instant Pot or air fryer"
-    description="Compare the Instant Pot Duo 6 qt with the Ninja Air Fryer Pro 5 qt. Pick the pot for one-pot meals, or the air fryer for crisp food."
->
-    <nav class="crumb" aria-label="Breadcrumb">
-        <a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Weeknight cooker</span>
-    </nav>
-    <h1>Best weeknight cooker: Instant Pot or air fryer</h1>
-    <GuideHero src={hero} alt="The Instant Pot on the counter beside a bowl of soup." />
-    <p>You get home late, and dinner is still ahead of you. The right machine depends on whether the food should simmer in one pot or come out crisp.</p>
-    <p><strong>Our pick for a one-pot meal:</strong> the Instant Pot Duo 6 qt. It can pressure cook, slow cook, steam, sauté, and keep food warm. The claim is pressure cooking can be up to 70% faster than older methods. It is listed for up to 6 people.</p>
-    <p><strong>Our pick when the food should be crisp:</strong> the Ninja Air Fryer Pro 5 qt. It air fries, bakes, roasts, reheats, and dehydrates. The claim is hot air, up to 400°F, crisps food with little or no oil. It holds up to 4 pounds of fries or 5 pounds of wings.</p>
-    <p class="notice">Price at the time of writing. Check Amazon for today's price.</p>
-    <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
-    <p>
-        <a class="cta-amazon" href={pot} rel="sponsored nofollow">See today's price for the 6 qt Instant Pot</a>
-    </p>
-    <GuideTable rows={rows} />
-    <p>
-        Read the <a href="/reviews/instant-pot-duo-6-qt-review-save-time-in-the-kitchen-b00flywnyq/">Instant Pot review</a> and the
-        <a href="/reviews/ninja-air-fryer-pro-5-qt-review-save-time-on-meals-b0h87wv6n4/">Ninja air fryer review</a> before you clear counter space.
-    </p>
+<Base title="Best Weeknight Cooker: Instant Pot or Air Fryer? | My Business Work" description="Instant Pot Duo 6 qt for one-pot meals, or Ninja Air Fryer Pro 5 qt for crispy food? We compare both and what to know before you buy.">
+    <article class="guide">
+        <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Weeknight cooker</span>
+        </nav>
+        <h1>Best Weeknight Cooker: Instant Pot or Air Fryer</h1>
+        <p class="subtitle">Dinner's still ahead and you're tired. Pick the pot for one-pot meals, or the air fryer for crispy food.</p>
+        <GuideHero src="/images/reviews/b00flywnyq/weeknight-soup.jpg" alt="The Instant Pot on the counter beside a bowl of soup." />
+        <section>
+          <p>You get home late and dinner's still ahead of you. So which machine gets food on the table faster, a pot or an air fryer?</p>
+          <p>It depends on what you're making. The Instant Pot Duo 6 qt is our pick for one-pot meals like soup, beans, and rice. The Ninja Air Fryer Pro 5 qt is our pick when you want food crisp, like fries, chicken, or vegetables.</p>
+          <p>One thing to know: both take counter space, and the Instant Pot lets out hot steam when you release the pressure fast, so keep your hands clear.</p>
+          <p><a class="cta-amazon" href={primary} rel="sponsored nofollow">See today's price for the 6 qt Instant Pot</a></p>
+          <p class="notice">Price at the time of writing. Check Amazon for today's price.</p>
+          <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
+        </section>
+        <section>
+          <h2>Our pick for a one-pot meal: Instant Pot Duo 6 qt</h2>
+          <p>If your dinner is soup, beans, rice, or something that cooks slowly, one pot saves you a pile of pans.</p>
+          <ul>
+            <li><strong>Many jobs in one.</strong> It can pressure cook, slow cook, steam, sauté, and keep food warm.</li>
+            <li><strong>Faster than older methods.</strong> The brand claims pressure cooking can be up to 70% faster.</li>
+            <li><strong>Family-sized.</strong> The brand says it makes enough for up to 6 people.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Our pick when you want crispy food: Ninja Air Fryer Pro 5 qt</h2>
+          <p>If you want fries, chicken, or vegetables crisp without waiting for a cold oven to heat up, an air fryer is the better fit.</p>
+          <ul>
+            <li><strong>Hot air instead of oil.</strong> The brand claims hot air up to 400°F makes food crisp with little or no oil.</li>
+            <li><strong>More than air frying.</strong> It air fries, bakes, roasts, reheats, and dehydrates.</li>
+            <li><strong>Roomy basket.</strong> It holds up to 4 pounds of fries or 5 pounds of chicken wings.</li>
+          </ul>
+        </section>
+        <h2>How they compare</h2>
+        <GuideTable rows={rows} />
+        <section class="panel panel-buy">
+          <h2>Buy the Instant Pot if</h2>
+          <ul>
+            <li>Buy it if dinner is often soup, beans, rice, or a slow cook.</li>
+            <li>Buy it if you want one pot instead of a pile of pans.</li>
+            <li>Buy it if you cook for a family or make a big batch to eat over a few days.</li>
+          </ul>
+        </section>
+        <section class="panel panel-skip">
+          <h2>Skip the Instant Pot if</h2>
+          <ul>
+            <li>Skip it if pressure cookers make you nervous. You'll need to learn a few safety steps first.</li>
+            <li>Skip it if you cook for big parties. It makes enough for about 6 people.</li>
+            <li>Skip it if you mostly want crispy food. An air fryer is a better pick.</li>
+          </ul>
+        </section>
+        <section class="panel panel-buy">
+          <h2>Buy the Ninja air fryer if</h2>
+          <ul>
+            <li>Buy it if frozen fries, chicken, and vegetables are regular weeknight meals.</li>
+            <li>Buy it if you don't want to wait for the oven to heat up.</li>
+            <li>Buy it if your counter is tight but you still want a good-sized basket.</li>
+          </ul>
+        </section>
+        <section class="panel panel-skip">
+          <h2>Skip the Ninja air fryer if</h2>
+          <ul>
+            <li>Skip it if you often cook for eight or more people. You'd have to cook in rounds.</li>
+            <li>Skip it if you want food that tastes just like deep-fried. Air frying is crisp, but different.</li>
+            <li>Skip it if you're not sure it'll fit on your counter. Measure first.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Important considerations</h2>
+          <h3>Both take counter space.</h3>
+          <p>Measure before you clear a spot.</p>
+          <h3>Pressure steam is hot.</h3>
+          <p>When you let the pressure out of the Instant Pot fast, hot steam comes out. Keep your hands and face away.</p>
+          <h3>Learning curve.</h3>
+          <p>The first few Instant Pot meals can feel confusing, so read the pressure steps.</p>
+          <h3>Batches.</h3>
+          <p>A big family may need to cook in two rounds in the air fryer.</p>
+          <h3>Brand claims.</h3>
+          <p>The "up to 70% faster" and "little or no oil" figures are what the brands claim. They won't be true for every recipe.</p>
+        </section>
+        <section>
+          <h2>FAQ</h2>
+          <h3>Is the Instant Pot or the air fryer better for weeknights?</h3>
+          <p>Yes, both can be. Pick the Instant Pot for one-pot meals, and the Ninja air fryer when you want food crisp.</p>
+          <h3>Can an air fryer replace an Instant Pot?</h3>
+          <p>No. The air fryer makes food crispy, but it doesn't pressure cook stews or beans.</p>
+          <h3>Can an Instant Pot make crispy food?</h3>
+          <p>No. It won't crisp fries like an air fryer.</p>
+          <h3>Does the Ninja air fryer need oil?</h3>
+          <p>No. The brand claims hot air crisps food with little or no oil.</p>
+          <h3>Will either one feed a family?</h3>
+          <p>Yes, for a small family. The Instant Pot is made for up to 6 people, and a big family may need two rounds in the air fryer.</p>
+        </section>
+        <section>
+          <h2>Bottom line</h2>
+          <p>For soups, beans, and rice, choose the Instant Pot Duo 6 qt. For fries, chicken, and vegetables that come out crisp, choose the Ninja Air Fryer Pro 5 qt. Either one can take some of the stress out of a late weeknight dinner.</p>
+          <p>Read our <a href="/reviews/instant-pot-duo-6-qt-review-save-time-in-the-kitchen-b00flywnyq/">Instant Pot review</a> and <a href="/reviews/ninja-air-fryer-pro-5-qt-review-save-time-on-meals-b0h87wv6n4/">Ninja air fryer review</a> before you clear counter space.</p>
+        </section>
+        <section class="price-box">
+          <h2>Check today's price</h2>
+          <p>If a faster weeknight dinner is what you need, check today's price on Amazon.</p>
+          <p><a class="cta-amazon" href={primary} rel="sponsored nofollow">See today's price for the 6 qt Instant Pot</a></p>
+          <p class="notice">Price at the time of writing. Check Amazon for today's price.</p>
+        </section>
+    </article>
 </Base>
-
-<style>
-    .crumb { color: var(--muted); font-size: 0.92rem; margin-bottom: 12px; }
-    .crumb a { color: var(--muted); }
-    .cta-amazon {
-        display: inline-block;
-        background: var(--amazon);
-        color: var(--amazon-ink);
-        font-weight: 700;
-        text-decoration: none;
-        border-radius: 8px;
-        padding: 12px 16px;
-        margin: 8px 0 18px;
-    }
-</style>
