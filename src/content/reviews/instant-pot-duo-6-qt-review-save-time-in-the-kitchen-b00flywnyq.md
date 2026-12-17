@@ -31,6 +31,9 @@ priceBox: |
   If faster weeknight dinners would make a difference, check today's price on Amazon.
 pubDate: 2026-11-16
 createdAt: "2026-11-16T11:05:00+08:00"
+moreGuide:
+  href: "/guides/best-weeknight-cooker-instant-pot-or-air-fryer/"
+  title: "Best Weeknight Cooker: Instant Pot or Air Fryer"
 ---
 
 ## Quick verdict

@@ -33,6 +33,9 @@ priceBox: |
   When we opened the product, the yellow warmer was $26.99. It showed 4.5 stars from about 1,946 reviews, with Prime, and it was in stock. Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-12-17
 createdAt: "2026-12-17T18:00:00Z"
+moreGuide:
+  href: "/guides/cozy-winter-gifts-under-50/"
+  title: "Cozy Winter Gifts Under $50"
 ---
 
 ## Quick verdict

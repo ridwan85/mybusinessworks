@@ -222,6 +222,14 @@ const jsonLd = reviewPageJsonLd({
       <CompareTable rows={data.compare} affiliateUrl={data.affiliateUrl} />
     </section>
 
+    {data.moreGuide && (
+      <section class="more-picks" aria-labelledby="more-picks-title">
+        <h2 id="more-picks-title">More picks like this</h2>
+        <p>This review is one pick. The guide compares it with the others.</p>
+        <a href={data.moreGuide.href}>{data.moreGuide.title}</a>
+      </section>
+    )}
+
     <!-- CTA -->
     <section class="cta-block" aria-labelledby="cta-title">
       <div class="cta-panel">
@@ -318,6 +326,25 @@ const jsonLd = reviewPageJsonLd({
     padding: 8px 0 28px;
     max-width: 920px;
     margin: 0 auto;
+  }
+
+  .more-picks {
+    margin: 8px 0 22px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+  }
+  .more-picks h2 {
+    margin: 0 0 6px;
+    font-size: 1.15rem;
+  }
+  .more-picks p {
+    margin: 0 0 8px;
+    color: var(--muted);
+  }
+  .more-picks a {
+    font-weight: 700;
   }
 
   .crumbs {

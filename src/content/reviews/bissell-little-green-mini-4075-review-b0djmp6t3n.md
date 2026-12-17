@@ -31,6 +31,9 @@ priceBox: |
   If fresh spills are a regular part of life at home, check today's price on Amazon.
 pubDate: 2026-11-11
 createdAt: 2026-11-11T22:36:00+08:00
+moreGuide:
+  href: "/guides/new-year-home-kitchen-reset/"
+  title: "New Year Home & Kitchen Reset: Practical Picks"
 ---
 
 ## Quick verdict

@@ -33,6 +33,9 @@ priceBox: |
   A recent price for the black Large pair was $14.99. The rating shown with that price was 4.5 stars from about 6,203 reviews. Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-12-17
 createdAt: "2026-12-17T18:05:00Z"
+moreGuide:
+  href: "/guides/cozy-winter-gifts-under-50/"
+  title: "Cozy Winter Gifts Under $50"
 ---
 
 ## Quick verdict

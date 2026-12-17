@@ -31,6 +31,9 @@ priceBox: |
   If one quick cup is all your mornings need, check today's price on Amazon.
 pubDate: 2026-11-11
 createdAt: 2026-11-11T22:07:11+08:00
+moreGuide:
+  href: "/guides/keurig-vs-electric-kettle/"
+  title: "Keurig K-Express vs an Electric Kettle"
 ---
 
 ## Quick verdict

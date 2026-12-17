@@ -1,0 +1,147 @@
+---
+import Base from '../../layouts/Base.astro';
+import RoundupPage from '../../components/RoundupPage.astro';
+import '../../styles/guides.css';
+
+const link = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=dailyvirald06-20`;
+
+const products = [
+    {
+        name: 'Hotdot hand warmers',
+        bestFor: 'Cold hands on a walk or a commute',
+        standout: 'A pair you recharge, with a small screen',
+        price: '$25.99',
+        href: link('B0CMQMYBK7'),
+        reviewHref: '/reviews/hotdot-rechargeable-hand-warmers-review-b0cmqmybk7/',
+        image: '/images/reviews/b0cmqmybk7/bench.jpg',
+        alt: 'Two black Hotdot hand warmers on a wood bench.',
+        prose: 'These are two small rechargeable warmers, one for each hand. The brand says they charge with USB-C, and a screen shows the heat and the battery. They warm your hands. They do not warm a room.',
+        tradeoff: 'The brand says the heat pauses when you set them down. They are a poor fit if you want a warmer that stays hot on a table.',
+        quick: 'Best Overall',
+        quickLine: 'Best if cold hands are the problem and you do not want to heat the whole room.',
+    },
+    {
+        name: 'TRENDOUX winter gloves',
+        bestFor: 'Covered hands in snow and wind',
+        standout: 'Touchscreen fabric on three fingers',
+        price: '$14.99',
+        href: link('B08FT41CDZ'),
+        reviewHref: '/reviews/trendoux-winter-gloves-review-b08ft41cdz/',
+        image: '/images/reviews/b08ft41cdz/bench.jpg',
+        alt: 'Black TRENDOUX winter gloves on a wood bench.',
+        prose: 'This is the black Large pair. The brand says the lining is 3M Thinsulate, and the thumb, index finger, and middle finger can tap a phone. They are the lowest price in this guide.',
+        tradeoff: 'The brand calls them waterproof for snow, and it says not to soak them. Use the size chart in the cart before you gift a pair.',
+        quick: 'Best Budget',
+        quickLine: 'Best if you know the glove size and want covered hands for the least money here.',
+    },
+    {
+        name: 'Cafzed mug warmer',
+        bestFor: 'A warm cup at a desk',
+        standout: '30 watts, six heat steps, and a timer',
+        price: '$26.99',
+        href: link('B0C4GVN6Z1'),
+        reviewHref: '/reviews/cafzed-mug-warmer-review-b0c4gvn6z1/',
+        image: '/images/reviews/b0c4gvn6z1/desk.jpg',
+        alt: 'A yellow Cafzed mug warmer on a wood desk with a white mug.',
+        prose: 'A yellow plate sits under a mug so a drink stays warm while you work. The brand says it is 30 watts, with six steps from 130°F to 180°F, and a timer that usually shuts off after 8 hours. There is no clothing size to guess.',
+        tradeoff: 'A flat mug bottom sits best. The brand says it cannot boil a drink. A mug is not included.',
+        quick: 'Best Gift',
+        quickLine: 'Best if they drink coffee at a desk and you do not want to guess a size.',
+    },
+    {
+        name: 'Utopia Bedding sherpa throw',
+        bestFor: 'A soft blanket with no plug',
+        standout: 'Sherpa on one side, no cord',
+        price: '$17.37',
+        href: link('B06X95K5RB'),
+        reviewHref: '/reviews/utopia-bedding-sherpa-throw-navy-review-b06x95k5rb/',
+        image: '/images/reviews/b06x95k5rb/chair.jpg',
+        alt: 'A navy sherpa throw on a chair.',
+        prose: 'This navy throw is soft, and it does not plug in. You drape it on a chair or a couch. It is a simple cozy gift when you do not want another gadget.',
+        tradeoff: 'It does not make its own heat. If you want a blanket that warms up, look at a heated throw instead.',
+    },
+    {
+        name: 'Landeer slippers',
+        bestFor: 'Warm feet on a cold floor',
+        standout: 'Memory foam and a fuzzy lining',
+        price: '$19.99',
+        href: link('B0F2F49DSR'),
+        reviewHref: '/reviews/landeer-memory-foam-slippers-review-b0f2f49dsr/',
+        image: '/images/reviews/b0f2f49dsr/rug.jpg',
+        alt: 'Black Landeer slippers on a rug.',
+        prose: 'These are black clog-style house slippers. The brand uses memory foam, a fuzzy lining, and a thick sole for cold floors indoors.',
+        tradeoff: 'They are not outdoor boots, and they are not heated. A wrong size is a poor gift, so check the chart.',
+    },
+    {
+        name: 'Bed Buddy neck wrap',
+        bestFor: 'A tired neck after a long day',
+        standout: 'You warm it, then it holds the heat',
+        price: '$20.10',
+        href: link('B00IKMRCI8'),
+        reviewHref: '/reviews/bed-buddy-lavender-neck-wrap-review-b00ikmrci8/',
+        image: '/images/reviews/b00ikmrci8/shoulders.jpg',
+        alt: 'A Bed Buddy neck wrap resting on shoulders.',
+        prose: 'This wrap sits on the neck and shoulders. You warm it first, then use it with no cord. The brand includes a lavender scent.',
+        tradeoff: 'Skip it if you want no scent, or if you want a powered massager. This one is a warm wrap, not a machine.',
+    },
+    {
+        name: 'Time May Tell merino socks',
+        bestFor: 'Thick socks inside winter boots',
+        standout: 'Four heathered pairs, 80 percent merino',
+        price: '$19.98',
+        href: link('B07XH1CHQL'),
+        reviewHref: '/reviews/time-may-tell-merino-socks-review-b07xh1chql/',
+        image: '/images/reviews/b07xh1chql/pack.jpg',
+        alt: 'Four pairs of heathered Time May Tell crew socks.',
+        prose: 'The pack is four crew pairs: two charcoal, one light grey, and one brown-grey. The brand says the blend is 80 percent merino wool, with a thick terry cushion.',
+        tradeoff: 'Use the size chart in the cart. The knit is thick, so a snug boot can feel tight.',
+    },
+];
+
+const faqs = [
+    {
+        q: 'Is there a cozy gift here with no clothing size?',
+        a: 'Yes. The hand warmers, the mug warmer, the sherpa throw, and the neck wrap do not need a size.',
+    },
+    {
+        q: 'Will the mug warmer boil a cup of coffee?',
+        a: 'No. The brand says the heat stays between 130°F and 180°F. It keeps a drink warm.',
+    },
+    {
+        q: 'Can I soak the winter gloves?',
+        a: 'No. The brand calls them waterproof for snow, and it says not to submerge them.',
+    },
+    {
+        q: 'Are the slippers outdoor boots?',
+        a: 'No. They are house slippers for a cold floor.',
+    },
+    {
+        q: 'Do the wool socks fit a snug boot?',
+        a: 'No, not if the boot is already tight. The brand says to leave extra room for the thick knit.',
+    },
+    {
+        q: 'Does the sherpa throw heat itself?',
+        a: 'No. It is a soft blanket with no plug.',
+    },
+];
+---
+
+<Base
+    title="Cozy Winter Gifts Under $50 | My Business Work"
+    description="Seven cozy winter gifts under $50 from reviews we already wrote. Hand warmers, gloves, a mug warmer, a throw, slippers, a neck wrap, and wool socks."
+>
+    <RoundupPage
+        crumb="Winter gifts"
+        h1="Cozy Winter Gifts Under $50"
+        subtitle="Seven gifts for cold days, all from reviews we already wrote, all under $50 when we checked."
+        lede={[
+            'A cold room does not always need a new heater. Sometimes the better gift is warm hands, warm feet, or a soft throw.',
+            'We picked seven products already on this site. Each one was under $50 when we wrote the review. Prices move, so the button on each row checks Amazon.',
+        ]}
+        close="Start with the Hotdot warmers if the problem is cold hands. Pick the gloves if you know the size and want the lowest price here. Pick the mug warmer if the gift should have no size at all."
+        hero="/images/reviews/b0cmqmybk7/bench.jpg"
+        heroAlt="Two black Hotdot hand warmers on a wood bench."
+        products={products}
+        faqs={faqs}
+    />
+</Base>

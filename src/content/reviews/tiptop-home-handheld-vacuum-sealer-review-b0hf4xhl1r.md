@@ -40,6 +40,9 @@ priceBox: |
   If you want leftovers that keep better, check today's price on Amazon.
 pubDate: 2026-11-11
 createdAt: 2026-11-11T11:22:50+08:00
+moreGuide:
+  href: "/guides/new-year-home-kitchen-reset/"
+  title: "New Year Home & Kitchen Reset: Practical Picks"
 ---
 
 ## Quick verdict

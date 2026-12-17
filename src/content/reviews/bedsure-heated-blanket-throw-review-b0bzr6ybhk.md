@@ -33,6 +33,9 @@ priceBox: |
   Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-11-11
 createdAt: 2026-11-11T22:35:00+08:00
+moreGuide:
+  href: "/guides/best-space-heater-for-one-room-under-50/"
+  title: "Best Space Heater for One Room Under $50"
 ---
 
 ## Quick verdict
