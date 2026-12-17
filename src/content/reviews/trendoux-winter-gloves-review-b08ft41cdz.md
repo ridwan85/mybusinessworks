@@ -9,21 +9,21 @@ imageSrc: "/images/reviews/b08ft41cdz/bench.jpg"
 imageCaption: "Black TRENDOUX gloves on a wood bench, one palm up and one showing the back and a 3M tag."
 images: [{"src":"/images/reviews/b08ft41cdz/bench.jpg","caption":"Black TRENDOUX gloves on a wood bench, one palm up and one showing the back and a 3M tag.","alt":"Pair of black TRENDOUX winter gloves on a wood bench beside a grey coat."},{"src":"/images/reviews/b08ft41cdz/phone.jpg","caption":"Gloved hands using a phone on a city sidewalk.","alt":"Person in a grey coat using a phone while wearing black TRENDOUX gloves."},{"src":"/images/reviews/b08ft41cdz/entry.jpg","caption":"The gloves on a bench with boots and a plain grey hat.","alt":"Black TRENDOUX gloves, brown boots, and a grey knit hat on a wood bench."}]
 hook: "Warm Gloves for a Cold Walk, If You Know the Two Limits"
-hookSupport: "Black winter gloves with a warm lining. The product text names three touchscreen fingers, and you should not dunk them."
+hookSupport: "Black winter gloves with a warm lining. Three fingers work on a phone, and they are for snow, not a soak."
 whyHelps: ["Your hands stay covered on a cold walk or a commute.","You can still try a phone without pulling a glove all the way off.","A strap and a cuff help keep wind off your wrists.","They are a clothing gift, not another gadget to charge."]
 angle: "convenience"
 ctaLabel: "See today's price for the winter gloves"
 features: ["Black TRENDOUX winter gloves, model TDST-11","3M Thinsulate lining, brand claim","Touchscreen fabric named on the thumb, index, and middle finger","Wrist strap, elastic cuff, and a grip palm","Hand wash"]
-shortVerdict: "Black winter gloves with a warm lining. The product text names three touchscreen fingers, and you should not dunk them."
+shortVerdict: "Black winter gloves with a warm lining. Three fingers work on a phone, and they are for snow, not a soak."
 buyIf: ["Buy them if you want warmer hands for walking, cycling, or a cold commute.","Buy them if you can use a phone with the thumb, index finger, and middle finger.","Buy them if you will check the size chart before you gift a pair."]
-skipIf: ["Skip them if you need every finger to work on a touchscreen. The product text names three.","Skip them if you need gloves you can soak. Do not submerge them.","Skip them if you do not know the wearer's size. The pair we reviewed is listed as Large."]
+skipIf: ["Skip them if you need every finger to work on a touchscreen. The brand names three.","Skip them if you need gloves you can soak. The brand says not to submerge them.","Skip them if you do not know the wearer's size. This pair is Large."]
 compare: [{"role":"this","name":"TRENDOUX winter gloves","bestFor":"You want gloves for cold weather, with a try at a touchscreen.","limit":"Three fingers are named for the screen, and you should not soak them.","href":"https://www.amazon.com/dp/B08FT41CDZ?tag=dailyvirald06-20"},{"role":"cheaper","name":"A thin knit glove","bestFor":"You want a cheap layer for a short errand.","limit":"It blocks less wind.","href":"https://www.amazon.com/s?k=knit%20winter%20gloves&tag=dailyvirald06-20"},{"role":"different","name":"Hotdot rechargeable hand warmers","bestFor":"You want heat in a pocket, not a glove.","limit":"You have to charge them. They are not a grip for a bike.","href":"https://www.amazon.com/dp/B0CMQMYBK7?tag=dailyvirald06-20"}]
 intro: |
-  Cold air finds your hands first. A warm glove is the simple fix, if the touchscreen and the water claims are the ones you think they are.
+  Cold air finds your hands first. A warm glove is the simple fix, if you know which fingers hit a phone and how wet they can get.
 
-  These TRENDOUX gloves are black, with a warm lining, a grip palm, and a wrist strap. The model line is TDST-11.
+  These TRENDOUX gloves are black, with a warm lining, a grip palm, and a wrist strap. The model is TDST-11.
 
-  Two limits matter. The product text names three fingers for a phone. And you should not dunk the gloves, even though the title says waterproof.
+  Two limits matter. The brand says three fingers work on a phone. The brand calls them waterproof for snow, and it says not to submerge them.
 
   See today's price for the winter gloves
 whyLead: "Cover for cold hands, with a clear limit on the phone and on the water."
@@ -43,21 +43,17 @@ Before you buy, read which fingers are supposed to work on a phone, and how far 
 
 ## Which fingers work on a phone
 
-The product description says the touchscreen fabric is on the thumb, the index finger, and the middle finger. That is three fingers.
+The brand says the touchscreen fabric is on the thumb, the index finger, and the middle finger. That is three fingers.
 
-A shop summary for the same model, TDST-11, says the whole palm works on a screen. Those two claims do not match.
+Use those three on your phone. The ring finger and the pinky are not the ones to count on. Wet fingertips and long nails can make a tap miss. The brand says that too.
 
-Plan on the three fingers named in the product description. Wet fingers and long nails can make a glove screen miss taps. The product text says that too.
+If you need every finger on a screen, these are the wrong gloves.
 
-If you need the ring finger and the pinky on a phone, these are the wrong gloves.
+## Fine in snow, but do not soak them
 
-## Do not dunk them
+The brand calls these gloves waterproof and windproof. They are for snow, cold wind, and a wet sidewalk. The brand points to a coating on the back of the hand, a layer inside the glove, and PU leather on the palm.
 
-The product title says waterproof. A feature graphic says 100 percent waterproof and windproof. The product text also describes a TPU insert, a coating on the back of the hand, and PU leather on the palm.
-
-A shop note for this same model says do not submerge the gloves in water.
-
-Treat them as gloves for snow, wind, and a wet sidewalk. Do not treat them as gloves you can soak in a sink or a puddle. The care line says to spot wash by hand in lukewarm water with a mild detergent.
+The brand also says not to submerge them. Do not soak them in a sink, and do not leave them sitting in a puddle. Spot wash by hand in lukewarm water with a mild detergent, and do not machine dry.
 
 ## Why these gloves help
 
@@ -74,16 +70,16 @@ Treat them as gloves for snow, wind, and a wet sidewalk. Do not treat them as gl
 - Model: TDST-11
 - Color and size we reviewed: Black, Large
 - Fill: 3M Thinsulate (brand claim)
-- Touchscreen: thumb, index, and middle finger in the product description
+- Touchscreen: thumb, index, and middle finger (brand claim)
 - Closure: wrist strap, elastic cuff, pull cord
 - Care: hand wash, do not machine dry
 - A stated weight: about 4.6 ounces for the pair
 
 ## Important considerations
 
-**Check the size before you gift them.** The pair in this review is the Large. A glove that is too tight is cold at the fingertips. A glove that is too loose lets wind in. Open the size chart on the product and match it to the person.
+**Check the size before you gift them.** This pair is Large. A glove that is too tight is cold at the fingertips. A glove that is too loose lets wind in. Use the size chart in the cart and match it to the person.
 
-**The material mix is a blend.** One product line lists 3M Thinsulate, cotton, lamination sponge, polyester, leather, and polyurethane. It is not a simple wool glove.
+**The material mix is a blend.** The brand lists 3M Thinsulate, cotton, a sponge layer, polyester, leather, and polyurethane. It is not a simple wool glove.
 
 **They are still bulky.** You can move your fingers, but this is a winter glove, not a thin typing glove.
 
@@ -91,11 +87,11 @@ Treat them as gloves for snow, wind, and a wet sidewalk. Do not treat them as gl
 
 ### Do all five fingers work on a touchscreen?
 
-No. The product description names the thumb, the index finger, and the middle finger. A shop summary says more of the palm works. Those claims do not match, so plan on the three fingers.
+No. The brand says the thumb, the index finger, and the middle finger are the touchscreen fingers. Plan on those three.
 
 ### Can I soak these gloves?
 
-No. Do not submerge them. The title says waterproof, and a shop note for this model says not to soak them.
+No. The brand calls them waterproof for snow and wind, and it says not to submerge them.
 
 ### Do they need a battery?
 
@@ -103,7 +99,7 @@ No. They are insulated gloves. There is nothing to charge.
 
 ### Is this the Large black pair?
 
-Yes. The color is black, the model is TDST-11, and the size line we used is Large. Check the chart if you need a different size.
+Yes. The color is black, the model is TDST-11, and the size is Large. Use the chart in the cart if you need a different size.
 
 ## Bottom line
 

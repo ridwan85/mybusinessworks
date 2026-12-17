@@ -7,13 +7,13 @@ category: "Beauty"
 affiliateUrl: "https://www.amazon.com/dp/B08DP1VHX1?tag=dailyvirald06-20"
 imageSrc: "/images/reviews/b08dp1vhx1/counter.jpg"
 imageCaption: "A round MainBasics brush on a bathroom counter, bristles up, with a lilac rim and a cotton strap."
-images: [{"src":"/images/reviews/b08dp1vhx1/counter.jpg","caption":"A round MainBasics brush on a bathroom counter, bristles up, with a lilac rim and a cotton strap.","alt":"Round dry body brush with beige bristles and white nodules on a marble counter."},{"src":"/images/reviews/b08dp1vhx1/back.jpg","caption":"The bristle side and the wood back, with mainbasics on the cotton strap.","alt":"Two views of a round wood body brush, one showing bristles and one showing the strap."},{"src":"/images/reviews/b08dp1vhx1/leg.jpg","caption":"A person in a long robe brushing a shin with the round brush.","alt":"Person in a long robe using a round body brush on a lower leg."}]
+images: [{"src":"/images/reviews/b08dp1vhx1/counter.jpg","caption":"A round MainBasics brush on a bathroom counter, bristles up, with a lilac rim and a cotton strap.","alt":"Round dry body brush with beige bristles and white nodules on a marble counter."},{"src":"/images/reviews/b08dp1vhx1/back.jpg","caption":"The bristle side and a plain wood back with a cotton hand strap.","alt":"Two views of a round wood body brush, one showing bristles and one showing a plain wood back."},{"src":"/images/reviews/b08dp1vhx1/leg.jpg","caption":"A person in a long robe brushing a shin with the round brush.","alt":"Person in a long robe using a round body brush on a lower leg."}]
 hook: "A Body Brush That Feels Firm, and Stops Short of Your Back"
 hookSupport: "A round wood brush with firm bristles and a short strap. It is for the body, not the face."
 whyHelps: ["Dry skin on arms and legs gets a simple brush before a shower.","The strap keeps it in your hand.","It needs no battery and no charger.","It is a small gift with no clothing size."]
 angle: "convenience"
 ctaLabel: "See today's price for the body brush"
-features: ["Round dry body brush, lavender rim","Natural bristles and white massage nodules","Short cotton hand strap printed mainbasics","Wood back","Use wet or dry, brand claim"]
+features: ["Round dry body brush, lavender rim","Natural bristles and white massage nodules","Short cotton hand strap","Plain wood back","Use wet or dry, brand claim"]
 shortVerdict: "A round wood brush with firm bristles and a short strap. It is for the body, not the face."
 buyIf: ["Buy it if you want a firm brush for arms and legs before a shower.","Buy it if a short hand strap is enough, and you are not trying to reach the middle of your back.","Buy it if you want a small self-care gift with nothing to charge."]
 skipIf: ["Skip it if you want a face brush. These bristles are for the body.","Skip it if you need a long handle for your back.","Skip it if you want a soft cloth feel. The bristles and the nodules are firm."]
@@ -21,7 +21,7 @@ compare: [{"role":"this","name":"MainBasics dry body brush","bestFor":"You want 
 intro: |
   Winter air dries skin out. A body brush is a small tool some people use on dry skin before a shower.
 
-  This MainBasics brush is round, with a pale wood back, a lilac rim, firm natural bristles, and white nodules. A cotton strap says mainbasics.
+  This MainBasics brush is round, with a plain pale wood back, a lilac rim, firm natural bristles, and white nodules. A short cotton strap keeps it in your hand.
 
   Two limits are easy to miss. It is not for your face. And the strap is short, so the middle of your back is hard to reach.
 
@@ -51,7 +51,7 @@ The color we reviewed is the lavender one, with a lilac rim and a light wood edg
 
 ## Your back is the catch
 
-The strap is a short cotton hand strap. In the photos it wraps the wood back and carries the word mainbasics. It keeps the brush from slipping out of your hand.
+The strap is a short cotton hand strap. It wraps a plain wood back and keeps the brush from slipping out of your hand. The wood itself has no printed mark.
 
 It is not a long handle. Arms, lower legs, and the sides of the body are the easy spots. The middle of your back is the hard spot. If that is the main job, look for a brush with a long handle instead.
 

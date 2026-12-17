@@ -1,6 +1,6 @@
 ---
 title: "Cafzed Mug Warmer Review: A Yellow Plate for a Warm Cup"
-description: "A yellow Cafzed mug warmer for a desk. 30 watts, six heat steps, and a timer. It will not boil a drink, and the photos of the top do not all match."
+description: "A yellow Cafzed mug warmer for a desk. 30 watts, six heat steps, and a timer. A flat mug bottom sits best, and the heat keeps coffee warm, not boiling."
 asin: "B0C4GVN6Z1"
 brand: "Cafzed"
 category: "Kitchen"
@@ -8,22 +8,22 @@ affiliateUrl: "https://www.amazon.com/dp/B0C4GVN6Z1?tag=dailyvirald06-20"
 imageSrc: "/images/reviews/b0c4gvn6z1/desk.jpg"
 imageCaption: "A yellow Cafzed mug warmer on a wood desk, with a white mug and a display reading 170."
 images: [{"src":"/images/reviews/b0c4gvn6z1/desk.jpg","caption":"A yellow Cafzed mug warmer on a wood desk, with a white mug and a display reading 170.","alt":"Yellow electric mug warmer with a ribbed top and a white coffee mug on a wood desk."},{"src":"/images/reviews/b0c4gvn6z1/top.jpg","caption":"The ribbed yellow top and the four buttons, with no mug on the plate.","alt":"Yellow mug warmer on a stone counter, showing diagonal ridges around a round center."},{"src":"/images/reviews/b0c4gvn6z1/hands.jpg","caption":"Hands in a grey sweater at a desk, one on the mug and one near the controls.","alt":"Person in a grey sweater using a yellow mug warmer beside a laptop."}]
-hook: "A Warm Cup at Your Desk, If the Photos Match"
-hookSupport: "A 30 watt yellow plate for a mug. It will not boil a drink, and the photos of the top do not all match."
+hook: "Check the Mug Bottom, Then Expect Warm, Not Boiling"
+hookSupport: "A 30 watt yellow plate for a desk mug. A flat bottom sits best, and the heat stays in a warm range."
 whyHelps: ["Your coffee stays on the desk while you work.","You can set a shutoff, so it is not left on all night by mistake.","The plate is small. It does not heat the room.","You can see a number on the little screen."]
 angle: "convenience"
 ctaLabel: "See today's price for the mug warmer"
 features: ["Yellow electric mug warmer, color 301 Yellow","30 watts","Six heat settings from 130 F to 180 F, brand claim","Timer from 1 to 12 hours, usual shutoff after 8 hours","Corded, mug not included"]
-shortVerdict: "A 30 watt yellow plate for a mug. It will not boil a drink, and the photos of the top do not all match."
-buyIf: ["Buy it if a cup goes cold while you work, and you want a small plate under the mug.","Buy it if you want a timer, and you are fine with keep-warm heat, not a boil.","Buy it if the ribbed yellow top in the main photo is the one you mean to buy."]
-skipIf: ["Skip it if you need to boil water. The brand says this plate cannot boil liquids.","Skip it if you need a baby bottle warmer. This is a mug plate.","Skip it if the black round plate in some graphics is the shape you want. The main photo is ribbed and yellow."]
-compare: [{"role":"this","name":"Cafzed mug warmer","bestFor":"You want to keep a mug warm at a desk.","limit":"It will not boil, and the photos of the top do not all match.","href":"https://www.amazon.com/dp/B0C4GVN6Z1?tag=dailyvirald06-20"},{"role":"cheaper","name":"A mug lid","bestFor":"You only need to slow down cooling for a little while.","limit":"It adds no heat.","href":"https://www.amazon.com/s?k=ceramic%20mug%20lid&tag=dailyvirald06-20"},{"role":"different","name":"MacKenzie-Childs electric kettle","bestFor":"You want water that actually boils.","limit":"It is a kettle, not a plate under a mug.","href":"https://www.amazon.com/dp/B0F56N9J2R?tag=dailyvirald06-20"}]
+shortVerdict: "A 30 watt yellow plate for a desk mug. A flat bottom sits best, and the heat stays in a warm range."
+buyIf: ["Buy it if a cup goes cold while you work, and your mug has a flat bottom.","Buy it if you want a timer, and warm coffee is enough.","Buy it if a small yellow plate on the desk is the gift you want."]
+skipIf: ["Skip it if you need boiling water. The brand says this plate cannot boil liquids.","Skip it if you need a baby bottle warmer. This is a mug plate.","Skip it if your favorite mug has a thick or rounded bottom."]
+compare: [{"role":"this","name":"Cafzed mug warmer","bestFor":"You want to keep a flat-bottom mug warm at a desk.","limit":"It keeps a drink warm. It does not boil it.","href":"https://www.amazon.com/dp/B0C4GVN6Z1?tag=dailyvirald06-20"},{"role":"cheaper","name":"A mug lid","bestFor":"You only need to slow down cooling for a little while.","limit":"It adds no heat.","href":"https://www.amazon.com/s?k=ceramic%20mug%20lid&tag=dailyvirald06-20"},{"role":"different","name":"MacKenzie-Childs electric kettle","bestFor":"You want water that actually boils.","limit":"It is a kettle, not a plate under a mug.","href":"https://www.amazon.com/dp/B0F56N9J2R?tag=dailyvirald06-20"}]
 intro: |
   You pour a cup, you open the laptop, and the coffee is cold before the cup is empty. A mug warmer is a small hot plate for that problem.
 
   This Cafzed model is yellow, corded, and about the size of a large coaster. The brand says it is 30 watts, with six heat steps and a timer.
 
-  Two things to settle before you buy: it will not boil a drink, and the photos of the top do not all show the same plate.
+  Two things to settle before you buy: your mug needs a flat bottom, and this plate keeps a drink warm. It does not boil it.
 
   See today's price for the mug warmer
 whyLead: "Keep a mug warm at the desk. Do not expect a kettle."
@@ -39,29 +39,25 @@ createdAt: "2026-12-17T18:00:00Z"
 
 The Cafzed warmer is a yellow electric plate for a mug. It is for a desk, not for a cold room.
 
-It can hold a warm drink in a useful range. It cannot boil. And you should look hard at the photos, because they do not all match.
+It can hold a warm drink in a useful range. It cannot boil. A flat mug bottom is the other check.
 
-## The photos do not match
+## Check your mug's bottom
 
 This is the check to make before you buy.
 
-The main product photo shows a yellow top with diagonal ridges and a round center for the mug. A timer graphic shows that same ribbed yellow top. The screen in those photos can read a temperature such as 180, or a timer such as 8h.
+The warmer is a flat yellow plate. Diagonal ridges circle a round center, and that center is where the mug sits. The brand says it fits ceramic and glass mugs, including larger ones.
 
-A different graphic shows a black round plate in the center, with yellow only at the edges. That is not the same top.
+A flat bottom sits on that plate, so the heat can reach the drink. A thick base, a rounded base, or a mug that rocks makes less contact. Less contact means a cooler sip.
 
-The color name on the product is 301 Yellow. The claim for size is 5.7 inches long, 4.5 inches wide, and 0.9 inches tall. The claim for weight is about 12 ounces. A mug is not included.
+The color is 301 Yellow. The brand says it is about 5.7 inches long, 4.5 inches wide, and 0.9 inches tall, and about 12 ounces. A mug is not included.
 
-If you want the ribbed yellow top, use the main photo as your check. If a black round plate is what you expected, this may not be that unit.
-
-## It will not boil your drink
+## It keeps coffee warm, not hot
 
 The brand says this plate cannot boil liquids. That is the heat limit, in plain words.
 
-The claim is 30 watts and six settings from 130°F to 180°F. A graphic groups the heat into three bands: about 130 to 140°F, about 150 to 160°F, and about 170 to 180°F. The middle band on that graphic is labeled for a candle. The hot band is labeled for coffee or tea.
+The claim is 30 watts and six settings from 130°F to 180°F. The lower steps are a mild warmth. The higher steps, up around 170°F to 180°F, are what the brand aims at coffee or tea. A cup that is already hot stays pleasant. A cold cup does not turn into a fresh boil.
 
-One line of brand text talks about control to a tenth of a degree. The steps on the graphic are about 10 degrees apart. We are not treating the tenth-of-a-degree line as real precision.
-
-This is keep-warm heat. If you want a rolling boil, use a kettle.
+If you want water that rolls, use a kettle.
 
 ## Why a desk plate helps
 
@@ -87,25 +83,25 @@ This is keep-warm heat. If you want a rolling boil, use a kettle.
 
 **Use a mug with a flat bottom.** The top is a flat plate. A flat mug sits on it. A very thick base has more material between the plate and the drink.
 
-**Do not use it as a baby bottle warmer.** Some graphics show a bottle on the plate. This is not a bottle warmer, and 30 watts is not a safe plan for infant milk. Skip it for that job.
+**Do not use it as a baby bottle warmer.** This is a mug plate. Thirty watts is not a safe plan for infant milk.
 
 **It stays plugged in.** There is a cord. It is not a travel warmer you toss in a bag with no outlet.
 
-**Candles are a side use on the graphic, not the reason to buy it.** If you want a lamp-style candle warmer, that is a different product.
+**A candle is a different job.** If you want a lamp that warms a candle from above, that is another product.
 
 ## FAQ
 
+### Does the mug bottom matter?
+
+Yes. A flat bottom sits on the plate. A thick or rounded bottom makes less contact, so the drink stays cooler.
+
 ### Will this mug warmer boil my coffee?
 
-No. The brand says the plate cannot boil liquids. The stated range is 130°F to 180°F.
-
-### Do the photos of the top match?
-
-No. The main photo shows a ribbed yellow top. Another graphic shows a black round plate. Check the photo for the color you add to the cart.
+No. The brand says the plate cannot boil liquids. The stated range is 130°F to 180°F. That keeps coffee warm, not hot like a kettle.
 
 ### Is a mug included?
 
-No. The product text says the mug is not included.
+No. You use a mug you already have.
 
 ### Does it shut itself off?
 
@@ -115,4 +111,4 @@ Yes. The brand says it usually shuts off after 8 hours, and you can set the time
 
 The Cafzed warmer is a fair winter desk gift when the job is a warm mug, not hot water from scratch.
 
-Read the photo note and the boil note before you buy. When we opened the product, the price was $26.99. Price at the time of writing. Check Amazon for today's price.
+Read the mug-bottom note and the heat note before you buy. When we opened the product, the price was $26.99. Price at the time of writing. Check Amazon for today's price.
