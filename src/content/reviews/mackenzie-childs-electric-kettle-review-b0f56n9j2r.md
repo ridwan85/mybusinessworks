@@ -31,6 +31,9 @@ priceBox: |
   If you want a kettle that brightens the counter, check today's price on Amazon.
 pubDate: 2026-11-11
 createdAt: 2026-11-11T21:28:30+08:00
+moreGuide:
+  href: "/guides/keurig-vs-electric-kettle/"
+  title: "Keurig K-Express vs an Electric Kettle"
 ---
 
 ## Quick verdict

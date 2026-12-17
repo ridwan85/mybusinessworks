@@ -33,6 +33,9 @@ priceBox: |
   When we checked, the navy throw was $17.37. Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-12-16
 createdAt: "2026-12-16T18:00:00+08:00"
+moreGuide:
+  href: "/guides/cozy-winter-gifts-under-50/"
+  title: "Cozy Winter Gifts Under $50"
 ---
 
 ## Quick verdict

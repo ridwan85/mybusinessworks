@@ -1,0 +1,135 @@
+---
+import Base from '../../layouts/Base.astro';
+import RoundupPage from '../../components/RoundupPage.astro';
+import '../../styles/guides.css';
+
+const link = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=dailyvirald06-20`;
+
+const products = [
+    {
+        name: 'Cisily sink caddy',
+        bestFor: 'A sponge, brush, and soap that stay apart',
+        standout: 'Stainless steel, and the tray slopes so water runs off',
+        price: 'See Amazon',
+        href: link('B0CJ4WZXQF'),
+        reviewHref: '/reviews/cisily-sink-caddy-review-kitchen-sink-organizer-b0cj4wzxqf/',
+        image: '/images/reviews/b0cj4wzxqf/sink-tidy.jpg',
+        alt: 'A stainless sink caddy holding a sponge and brushes.',
+        prose: 'The caddy gives the sponge, the brush, and the soap a spot of their own. The brand says the tray slopes so water can run off, and there is nothing to install. You set it on the counter.',
+        tradeoff: 'It is not a dish rack, and it does not hang from suction cups. It also will not hold a drawer full of spoons.',
+        quick: 'Best Overall',
+        quickLine: 'Best if the sink is the first mess you want gone.',
+    },
+    {
+        name: 'TempPro TP19H thermometer',
+        bestFor: 'A fast check at the stove',
+        standout: 'A handheld thermometer, not a leave-in probe',
+        price: '$15.99',
+        href: link('B0GY87N78J'),
+        reviewHref: '/reviews/temppro-tp19h-thermometer-review-b0gy87n78j/',
+        image: '/images/reviews/b0gy87n78j/counter.jpg',
+        alt: 'A TempPro thermometer on a kitchen counter.',
+        prose: 'This is a small thermometer you hold over a pot or a pan. It is the lowest dollar price we recorded in this guide. It helps when you want a number instead of a guess.',
+        tradeoff: 'It will not stay in the oven while something cooks. It is a quick check, then you set it down.',
+        quick: 'Best Budget',
+        quickLine: 'Best if you want a useful kitchen tool and the smallest price we wrote down.',
+    },
+    {
+        name: 'GUANCI baking mats',
+        bestFor: 'Cookies and sheet pans you use often',
+        standout: 'Four reusable silicone mats, plus bands to roll them',
+        price: '$16.99',
+        href: link('B08PVXK8J1'),
+        reviewHref: '/reviews/guanci-silicone-baking-mats-review-b08pvxk8j1/',
+        image: '/images/reviews/b08pvxk8j1/set.jpg',
+        alt: 'A set of beige silicone baking mats.',
+        prose: 'The set is four beige mats with grey edges and circle guides, plus two bands so you can roll them up. They line a pan. They are not a pan.',
+        tradeoff: 'Skip them if the oven rarely gets used, or if your pans are an odd size. They fit common half-sheet pans and smaller ones.',
+        quick: 'Best Everyday Pick',
+        quickLine: 'Best if you bake often and you are tired of tearing parchment.',
+    },
+    {
+        name: 'Tiptop Home vacuum sealer',
+        bestFor: 'Leftovers with less air in the bag',
+        standout: 'Cordless, one button, 30 reusable bags',
+        price: 'See Amazon',
+        href: link('B0HF4XHL1R'),
+        reviewHref: '/reviews/tiptop-home-handheld-vacuum-sealer-review-b0hf4xhl1r/',
+        image: '/images/reviews/b0hf4xhl1r/kitchen-counter.jpg',
+        alt: 'A handheld vacuum sealer beside sealed food bags.',
+        prose: 'The sealer is small and cordless. The brand says one press pulls air out and seals in about 5 seconds. Thirty reusable valve bags come in the box.',
+        tradeoff: 'It does not work with normal zip bags. You also have to keep it charged.',
+    },
+    {
+        name: 'BISSELL Little Green Mini',
+        bestFor: 'One fresh spill on fabric',
+        standout: 'A small spot cleaner with a cord',
+        price: 'See Amazon',
+        href: link('B0DJMP6T3N'),
+        reviewHref: '/reviews/bissell-little-green-mini-4075-review-b0djmp6t3n/',
+        image: '/images/reviews/b0djmp6t3n/couch-stain.jpg',
+        alt: 'A small spot cleaner on a couch.',
+        prose: 'This is a compact cleaner for one spot on a couch or a rug. You spray, scrub, and pull the dirty water back up. It is for a mess you can see, not a whole room.',
+        tradeoff: 'It needs an outlet, and you empty the dirty tank after you use it. It will not clean a full carpet.',
+    },
+    {
+        name: 'Levoit top-fill humidifier',
+        bestFor: 'Dry bedroom air',
+        standout: 'A 2.5 liter tank you fill from the top',
+        price: 'See Amazon',
+        href: link('B0C2C9NHZW'),
+        reviewHref: '/reviews/levoit-top-fill-humidifier-review-easy-bedroom-care-b0c2c9nhzw/',
+        image: '/images/reviews/b0c2c9nhzw/bedroom-night.jpg',
+        alt: 'A white humidifier on a bedroom nightstand.',
+        prose: 'Winter air dries a bedroom out. This humidifier holds 2.5 liters, and you fill it from the top, so you do not flip a heavy tank. A knob runs it. There is no app.',
+        tradeoff: 'It is for a bedroom, not a large open room. The tank still needs a regular clean.',
+    },
+];
+
+const faqs = [
+    {
+        q: 'Do I have to install the sink caddy?',
+        a: 'No. You set it on the counter. There is nothing to stick or screw in.',
+    },
+    {
+        q: 'Can the thermometer stay in the oven?',
+        a: 'No. It is a fast check at the stove, not a probe you leave in the oven.',
+    },
+    {
+        q: 'Are the baking mats a baking pan?',
+        a: 'No. They are liners. You still need a pan under them.',
+    },
+    {
+        q: 'Can the vacuum sealer use a normal zip bag?',
+        a: 'No. It needs the valve bags that come with it.',
+    },
+    {
+        q: 'Will the spot cleaner wash a whole carpet?',
+        a: 'No. It works one spot at a time.',
+    },
+    {
+        q: 'Does the humidifier need a phone app?',
+        a: 'No. It has a knob. There is no app and no humidity number on a screen.',
+    },
+];
+---
+
+<Base
+    title="New Year Home & Kitchen Reset: Practical Picks | My Business Work"
+    description="Six practical home and kitchen picks from reviews we already wrote. A sink caddy, a thermometer, baking mats, a vacuum sealer, a spot cleaner, and a bedroom humidifier."
+>
+    <RoundupPage
+        crumb="Home reset"
+        h1="New Year Home & Kitchen Reset: Practical Picks"
+        subtitle="Six tools that make the house easier to run, taken from reviews we already wrote."
+        lede={[
+            'A new year is a good time to fix the small messes. The wet sponge. The guess at the stove. The bag of leftovers with too much air.',
+            'These six picks are already reviewed on this site. We did not add new products. Where we wrote a dollar price, it is in the table. Where we did not, the button still opens Amazon.',
+        ]}
+        close="Start with the sink caddy if the counter is the daily mess. Add the thermometer if you want the lowest price we recorded. Add the baking mats if the oven is part of the week."
+        hero="/images/reviews/b0cj4wzxqf/sink-tidy.jpg"
+        heroAlt="A stainless sink caddy holding a sponge and brushes."
+        products={products}
+        faqs={faqs}
+    />
+</Base>

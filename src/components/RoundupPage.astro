@@ -1,0 +1,153 @@
+---
+import ResponsiveImg from './ResponsiveImg.astro';
+import { localImageSize } from '../lib/image-size';
+
+interface Product {
+    name: string;
+    bestFor: string;
+    standout: string;
+    price: string;
+    href: string;
+    reviewHref: string;
+    image: string;
+    alt: string;
+    prose: string;
+    tradeoff: string;
+    quick?: string;
+    quickLine?: string;
+}
+
+interface Faq {
+    q: string;
+    a: string;
+}
+
+interface Props {
+    crumb: string;
+    h1: string;
+    subtitle: string;
+    lede: string[];
+    close: string;
+    hero: string;
+    heroAlt: string;
+    products: Product[];
+    faqs: Faq[];
+}
+
+const { crumb, h1, subtitle, lede, close, hero, heroAlt, products, faqs } = Astro.props;
+const quick = products.filter((product) => product.quick);
+const heroSize = localImageSize(hero);
+const PRICE_NOTE = 'Price at the time of writing, check Amazon for today\'s price.';
+---
+
+<article class="guide">
+    <nav class="crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <a href="/guides/">Guides</a> / <span aria-current="page">{crumb}</span>
+    </nav>
+    <h1>{h1}</h1>
+    <p class="subtitle">{subtitle}</p>
+    <figure class="guide-hero">
+        <ResponsiveImg
+            src={hero}
+            alt={heroAlt}
+            width={heroSize?.width}
+            height={heroSize?.height}
+            sizes="(max-width: 780px) 92vw, 720px"
+            loading="eager"
+            fetchpriority="high"
+        />
+    </figure>
+    {lede.map((paragraph) => <p>{paragraph}</p>)}
+    <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
+
+    <h2>Quick picks</h2>
+    <ul class="quick-picks">
+        {quick.map((product) => (
+            <li>
+                <p class="role">{product.quick}</p>
+                <h3>{product.name}</h3>
+                <p>{product.quickLine}</p>
+                <a class="cta-amazon" href={product.href} rel="sponsored nofollow">{'Check today\'s price on Amazon'}</a>
+            </li>
+        ))}
+    </ul>
+
+    <h2>How they compare</h2>
+    <div class="roundup-table">
+        <table class="compare-table">
+            <thead>
+                <tr>
+                    <th scope="col">Product</th>
+                    <th scope="col">Best for</th>
+                    <th scope="col">Standout</th>
+                    <th scope="col">Price at writing</th>
+                    <th scope="col">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                {products.map((product) => (
+                    <tr>
+                        <th scope="row">{product.name}</th>
+                        <td data-label="Best for">{product.bestFor}</td>
+                        <td data-label="Standout">{product.standout}</td>
+                        <td data-label="Price at writing">{product.price}</td>
+                        <td data-label="Price">
+                            <a class="cta-amazon" href={product.href} rel="sponsored nofollow">Check today's price on Amazon</a>
+                        </td>
+                    </tr>
+                ))}
+            </tbody>
+        </table>
+    </div>
+    <p class="notice">{PRICE_NOTE}</p>
+
+    {products.map((product) => {
+        const size = localImageSize(product.image);
+        return (
+            <section class="pick-block">
+                <h2>{product.name}</h2>
+                <ResponsiveImg
+                    src={product.image}
+                    alt={product.alt}
+                    width={size?.width}
+                    height={size?.height}
+                    sizes="(max-width: 780px) 92vw, 720px"
+                    loading="lazy"
+                />
+                <p>{product.prose}</p>
+                <p><strong>The trade-off.</strong> {product.tradeoff}</p>
+                <p><a class="cta-amazon" href={product.href} rel="sponsored nofollow">Check today's price on Amazon</a></p>
+                <p><a class="review-link" href={product.reviewHref}>Read our full review</a></p>
+            </section>
+        );
+    })}
+
+    <section>
+        <h2>FAQ</h2>
+        {faqs.map((faq) => (
+            <div>
+                <h3>{faq.q}</h3>
+                <p>{faq.a}</p>
+            </div>
+        ))}
+    </section>
+
+    <section>
+        <h2>Bottom line</h2>
+        <p>{close}</p>
+        <p class="notice">{PRICE_NOTE}</p>
+        <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
+    </section>
+</article>
+
+<style>
+    .guide-hero { margin: 0 0 16px; }
+    .guide-hero :global(img) {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: 12px;
+        max-height: 320px;
+    }
+</style>

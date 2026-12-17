@@ -33,6 +33,9 @@ priceBox: |
   When we checked, the set was $16.99. Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-12-16
 createdAt: "2026-12-16T18:10:00+08:00"
+moreGuide:
+  href: "/guides/new-year-home-kitchen-reset/"
+  title: "New Year Home & Kitchen Reset: Practical Picks"
 ---
 
 ## Quick verdict

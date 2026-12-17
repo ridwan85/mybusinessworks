@@ -74,6 +74,13 @@ const reviews = defineCollection({
             )
             .length(3),
         angle: z.enum(['time', 'convenience', 'incident']),
+        /** Link up to a comparison guide that includes this review. */
+        moreGuide: z
+            .object({
+                href: z.string().min(1),
+                title: z.string().min(1),
+            })
+            .optional(),
         ctaLabel: z.string().optional(),
         features: z.array(z.string()),
         pubDate: z.coerce.date(),
