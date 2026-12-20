@@ -43,6 +43,11 @@ function rehypeSponsoredLinks() {
 export default defineConfig({
     site: 'https://mybusinesswork.com',
     output: 'static',
+    // Gumroad short links live in public/<slug>/index.html, not here:
+    // /worksheet, /playbook, /reality-check, /workbook, /launch-kit, /bundle.
+    // GitHub Pages cannot send an external HTTP redirect. Those files use an
+    // instant meta refresh, location.replace, and a clickable link. The host
+    // already 301s /slug to /slug/ when the page is a directory index.
     redirects: {
         '/categories/home': '/categories/home-living/',
         '/categories/home-decor': '/categories/home-living/',
