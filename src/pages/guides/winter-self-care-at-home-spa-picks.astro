@@ -1,0 +1,204 @@
+---
+import Base from '../../layouts/Base.astro';
+import RoundupPage from '../../components/RoundupPage.astro';
+import '../../styles/guides.css';
+
+const link = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=dailyvirald06-20`;
+
+const products = [
+    {
+        name: 'SAMEAT towel warmer',
+        bestFor: 'A warm dry towel after a shower',
+        standout: 'A timer, then it shuts off',
+        price: 'See Amazon',
+        href: link('B0C7KQTXV1'),
+        reviewHref: '/reviews/sameat-towel-warmer-review-winter-spa-gift-b0c7kqtxv1/',
+        image: '/images/reviews/b0c7kqtxv1/bath-counter.jpg',
+        alt: 'Round white SAMEAT towel warmer on a bathroom counter, flat wood handle on the lid, rolled beige towel beside it, snow outside the window.',
+        prose: 'This is a tall white bucket for a dry towel. The brand claims it holds up to two 40 by 70 inch towels. The timers are 30 minutes, 1 hour, 2 hours, or 4 hours, and then it shuts off. It plugs in, and the claim is 450 watts. There is nothing to install.',
+        tradeoff: 'It warms towels that are already dry. It will not dry a wet towel, and it will not heat the bathroom. The brand lists two sizes, so measure the counter before you buy.',
+        quick: 'Best Overall',
+        quickLine: 'Best if a cold towel is the winter problem you want to fix.',
+        buyIf: [
+            'Buy it if you hate stepping out of a shower into a cold towel.',
+            'Buy it if you want a warm towel with nothing to install.',
+            'Buy it if you want a practical gift with no size to guess.',
+        ],
+        skipIf: [
+            'Skip it if you want it to dry a wet towel.',
+            'Skip it if you want it to heat the whole bathroom.',
+            'Skip it if you do not have room for a tall bucket.',
+        ],
+    },
+    {
+        name: 'AmazeFan bath pillow',
+        bestFor: 'Neck rest in a smooth tub',
+        standout: 'Mesh pillow with 7 suction cups',
+        price: '$26.35',
+        href: link('B07QTXHF1T'),
+        reviewHref: '/reviews/amazefan-bath-pillow-review-b07qtxhf1t/',
+        image: '/images/reviews/b07qtxhf1t/tub.jpg',
+        alt: 'A white two-panel mesh bath pillow on a bathtub rim.',
+        prose: 'This is a white mesh pillow with a small headrest and a wider pad for your back. The brand claims 7 suction cups hold it on a smooth tub. The claim is the mesh lets water through so it can dry. It was $26.35 when we checked.',
+        tradeoff: 'A textured tub will not hold the cups. It is a pillow. It does not heat the water, and it is not a jet.',
+        buyIf: [
+            'Buy it if you soak in the tub and your neck gets tired.',
+            'Buy it if your tub is smooth enough for suction cups.',
+            'Buy it if you want a small bath gift with no size to guess.',
+        ],
+        skipIf: [
+            'Skip it if you only take showers. A bath pillow needs a tub.',
+            'Skip it if the tub is textured. Suction cups slip on rough surfaces.',
+            'Skip it if you want jets, heat, or a massager. This is a pillow.',
+        ],
+    },
+    {
+        name: 'MainBasics dry body brush',
+        bestFor: 'Firm brushing on arms and legs',
+        standout: 'No battery, $9.99 when we checked',
+        price: '$9.99',
+        href: link('B08DP1VHX1'),
+        reviewHref: '/reviews/mainbasics-dry-body-brush-review-b08dp1vhx1/',
+        image: '/images/reviews/b08dp1vhx1/counter.jpg',
+        alt: 'Round dry body brush with beige bristles and white nodules on a marble counter.',
+        prose: 'This is a round wood brush with firm natural bristles, white nodules, and a short cotton strap. The one in our review has a lavender rim. The claim is model MB111, about 4.25 inches across. It was $9.99 when we checked. There is nothing to charge.',
+        tradeoff: 'It is not a face brush. The strap fits a hand, not a long reach, so the middle of the back is hard to get to. The brand talks about circulation. That is a claim, not a medical treatment.',
+        quick: 'Best Budget',
+        quickLine: 'Best if you want the small dry-skin step most people skip, and you will use it on arms and legs.',
+        buyIf: [
+            'Buy it if you want a firm brush for arms and legs before a shower.',
+            'Buy it if a short hand strap is enough, and you are not trying to reach the middle of your back.',
+            'Buy it if you want a small self-care tool with nothing to charge.',
+        ],
+        skipIf: [
+            'Skip it if you want a face brush. These bristles are for the body.',
+            'Skip it if you need a long handle for your back.',
+            'Skip it if you want a soft cloth feel. The bristles and the nodules are firm.',
+        ],
+    },
+    {
+        name: 'BAIMEI IcyMe jade set',
+        bestFor: 'A cool face massage with no battery',
+        standout: 'A roller and a flat stone',
+        price: 'See Amazon',
+        href: link('B08RD6S5HF'),
+        reviewHref: '/reviews/baimei-icyme-gua-sha-jade-roller-set-review-b08rd6s5hf/',
+        image: '/images/reviews/b08rd6s5hf/morning-depuff.jpg',
+        alt: 'The jade roller on the bathroom counter.',
+        prose: 'The BAIMEI IcyMe set is a jade roller and a flat gua sha stone. You glide them on your face by hand. The claim is the stones are natural jade, and the color can vary. No serum comes in the box. This is a cool massage, not a medical treatment.',
+        tradeoff: 'It will not erase wrinkles. Jade can crack on a hard floor. There is no motor and no heat.',
+        buyIf: [
+            'Buy it if you want a simple face massage with no motor or battery.',
+            'Buy it if a cool stone is the morning step you want.',
+            'Buy it if you want a small gift with no size to guess.',
+        ],
+        skipIf: [
+            'Skip it if you want a tool that vibrates or heats up. These are plain stones.',
+            'Skip it if you hope it will erase wrinkles. It is a cool massage, not a fix.',
+            'Skip it if things often get knocked off the counter. Jade can crack when it is dropped.',
+        ],
+    },
+    {
+        name: 'Bedsure satin pillowcases',
+        bestFor: 'Less rubbing on hair overnight',
+        standout: 'Two queen cases, polyester satin',
+        price: 'See Amazon',
+        href: link('B0BSNHVW5Q'),
+        reviewHref: '/reviews/bedsure-satin-pillowcases-queen-set-review-b0bsnhvw5q/',
+        image: '/images/reviews/b0bsnhvw5q/bedroom-ready.jpg',
+        alt: 'Light turquoise satin pillowcases on a made bed.',
+        prose: 'This is a set of two queen pillowcases, 20 by 30 inches. The brand claims the fabric is 100 percent polyester satin, with a silk-like feel. A fold-over flap holds the pillow in, so there is no zipper. The claim is a smoother face rubs less than cotton. Results vary from person to person.',
+        tradeoff: 'These are not real silk. Pillows are not in the box. A hot wash can ruin the smooth finish. The brand claims a gentle cycle and mild detergent.',
+        buyIf: [
+            'Buy it if curly or fine hair gets frizzy on cotton pillowcases.',
+            'Buy it if you want a silk-like feel without buying real silk.',
+            'Buy it if you need a simple bedroom upgrade and you know a color that fits the bed.',
+        ],
+        skipIf: [
+            'Skip it if you want real silk. These are polyester satin.',
+            'Skip it if you need pillows too. You only get the two cases.',
+            'Skip it if you wash everything on hot. High heat can ruin the smooth finish.',
+        ],
+    },
+    {
+        name: 'Bedsure heated throw',
+        bestFor: 'Warmth for one person on the couch',
+        standout: '6 heat levels and an 8-hour shutoff',
+        price: 'See Amazon',
+        href: link('B0BZR6YBHK'),
+        reviewHref: '/reviews/bedsure-heated-blanket-throw-review-b0bzr6ybhk/',
+        image: '/images/reviews/b0bzr6ybhk/couch-cozy.jpg',
+        alt: 'A folded grey heated throw, with the soft side and the fuzzy side showing.',
+        prose: 'This grey throw is 50 by 60 inches. The brand claims 6 heat levels, a timer, and an 8-hour auto shutoff. One side is flannel and the other is sherpa. The claim is 100 watts from a normal outlet. Unplugged, it is still a soft throw.',
+        tradeoff: 'It covers one person, not a whole bed. It has to be plugged in to make heat. On a long night it turns itself off after 8 hours.',
+        quick: 'Best for Cold Nights',
+        quickLine: 'Best if you want warmth on one person and you do not want to heat the whole room.',
+        buyIf: [
+            'Buy it if you get cold on the couch or at a desk and want warmth where you sit.',
+            'Buy it if you would rather warm yourself than heat the whole room.',
+            'Buy it if you want a practical gift for someone who is always cold.',
+        ],
+        skipIf: [
+            'Skip it if you need a blanket for a whole bed. At 50 by 60 inches, it covers one person.',
+            'Skip it if there is no outlet near the couch. It has to be plugged in to heat.',
+            'Skip it if you want heat that stays on all night. It turns itself off after 8 hours.',
+        ],
+    },
+];
+
+const faqs = [
+    {
+        q: 'Is the dry body brush the pick most people overlook?',
+        a: 'Yes. It is the smallest tool here, and it was $9.99 when we checked. The bristles are for arms and legs, not the face, and the short strap will not reach the middle of your back.',
+    },
+    {
+        q: 'Can the towel warmer dry a wet towel?',
+        a: 'No. It warms towels that are already dry. It will not heat the bathroom either.',
+    },
+    {
+        q: 'Will the bath pillow stay on any tub?',
+        a: 'No. The brand claims 7 suction cups hold it on a smooth tub. A textured tub will not hold them.',
+    },
+    {
+        q: 'Does the jade set need a battery?',
+        a: 'No. You move the roller and the flat stone by hand. It will not erase wrinkles, and jade can crack if you drop it.',
+    },
+    {
+        q: 'Are the satin pillowcases real silk?',
+        a: 'No. The brand claims they are 100 percent polyester satin. They feel silk-like, and pillows are not included.',
+    },
+    {
+        q: 'Does the heated throw cover a whole bed?',
+        a: 'No. It is 50 by 60 inches, so it covers one person. It also turns itself off after 8 hours.',
+    },
+];
+---
+
+<Base
+    title="At-Home Winter Spa & Self-Care Picks: 6 Cozy Bathroom & Bedroom Upgrades | My Business Work"
+    description="Six at-home winter spa picks from reviews we already wrote. A towel warmer, a bath pillow, a body brush, a jade set, satin pillowcases, and a heated throw."
+>
+    <RoundupPage
+        crumb="Winter self-care"
+        h1="At-Home Winter Spa & Self-Care Picks: 6 Cozy Bathroom & Bedroom Upgrades"
+        subtitle="Six bathroom and bedroom upgrades for dry winter skin and cold nights, from reviews we already wrote."
+        lede={[
+            'Late winter air dries skin out. A warm bath is the easy part of a cold night. Bedtime is when a chilly room and a rough pillowcase show up.',
+            'We picked six upgrades from reviews we already wrote. A towel warmer, a bath pillow, a body brush, a jade roller set, satin pillowcases, and a heated throw. We did not add new products.',
+            'Where we wrote a dollar amount, that is the price at the time of writing. The button on each row checks Amazon for today\'s price.',
+        ]}
+        overlooked={{
+            title: 'The one most people overlook',
+            paragraphs: [
+                'It is the MainBasics dry body brush. It is the smallest tool on this list, and it was $9.99 when we checked. Next to a towel warmer or a heated throw, it is easy to pass by.',
+                'It is also easy to buy for the wrong job. The bristles are firm, and they are for arms and legs, not the face. The strap is a short hand strap, so it will not reach the middle of your back.',
+                'Two other limits are easy to miss. The bath pillow needs a smooth tub, or the suction cups slip. The satin pillowcases feel silk-like, and they are polyester, not real silk. The box has cases only. Pillows are not included.',
+            ],
+        }}
+        close="Start with the SAMEAT towel warmer if a cold towel is the problem. Pick the body brush if you want the small step most people skip, and you will use it on arms and legs. Pick the heated throw if you want warmth on one person, not a warmer room."
+        hero="/images/reviews/b0c7kqtxv1/bath-counter.jpg"
+        heroAlt="Round white SAMEAT towel warmer on a bathroom counter, flat wood handle on the lid, rolled beige towel beside it, snow outside the window."
+        products={products}
+        faqs={faqs}
+    />
+</Base>

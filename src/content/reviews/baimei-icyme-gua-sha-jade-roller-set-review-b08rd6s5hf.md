@@ -31,6 +31,9 @@ priceBox: |
   If a simple, cooling morning step sounds right, check today's price on Amazon.
 pubDate: 2026-11-17
 createdAt: "2026-11-17T08:35:00+08:00"
+moreGuide:
+  href: "/guides/winter-self-care-at-home-spa-picks/"
+  title: "At-Home Winter Spa & Self-Care Picks: 6 Cozy Bathroom & Bedroom Upgrades"
 ---
 
 ## Quick verdict

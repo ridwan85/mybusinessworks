@@ -66,6 +66,7 @@ const buyerLine = entry.body
 const angleLabel =
   data.angle === 'time' ? 'Saves time' : data.angle === 'incident' ? 'Fewer messes' : 'Easier day';
 
+const moreGuides = !data.moreGuide ? [] : Array.isArray(data.moreGuide) ? data.moreGuide : [data.moreGuide];
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const categorySlug = data.category ? slugifyCategory(data.category) : undefined;
 const categoryHref = categorySlug ? `/categories/${categorySlug}/` : undefined;
@@ -222,11 +223,23 @@ const jsonLd = reviewPageJsonLd({
       <CompareTable rows={data.compare} affiliateUrl={data.affiliateUrl} />
     </section>
 
-    {data.moreGuide && (
+    {moreGuides.length > 0 && (
       <section class="more-picks" aria-labelledby="more-picks-title">
         <h2 id="more-picks-title">More picks like this</h2>
-        <p>This review is one pick. The guide compares it with the others.</p>
-        <a href={data.moreGuide.href}>{data.moreGuide.title}</a>
+        <p>
+          {moreGuides.length === 1
+            ? 'This review is one pick. The guide compares it with the others.'
+            : 'This review is one pick. These guides compare it with the others.'}
+        </p>
+        {moreGuides.length === 1 ? (
+          <a href={moreGuides[0].href}>{moreGuides[0].title}</a>
+        ) : (
+          <ul>
+            {moreGuides.map((guide) => (
+              <li><a href={guide.href}>{guide.title}</a></li>
+            ))}
+          </ul>
+        )}
       </section>
     )}
 
@@ -345,6 +358,13 @@ const jsonLd = reviewPageJsonLd({
   }
   .more-picks a {
     font-weight: 700;
+  }
+  .more-picks ul {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+  .more-picks li {
+    margin: 0.35rem 0;
   }
 
   .crumbs {

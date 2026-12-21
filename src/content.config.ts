@@ -74,12 +74,22 @@ const reviews = defineCollection({
             )
             .length(3),
         angle: z.enum(['time', 'convenience', 'incident']),
-        /** Link up to a comparison guide that includes this review. */
+        /** Link up to a comparison guide that includes this review. One object, or a list when the review sits in more than one guide. */
         moreGuide: z
-            .object({
-                href: z.string().min(1),
-                title: z.string().min(1),
-            })
+            .union([
+                z.object({
+                    href: z.string().min(1),
+                    title: z.string().min(1),
+                }),
+                z
+                    .array(
+                        z.object({
+                            href: z.string().min(1),
+                            title: z.string().min(1),
+                        }),
+                    )
+                    .min(1),
+            ])
             .optional(),
         ctaLabel: z.string().optional(),
         features: z.array(z.string()),

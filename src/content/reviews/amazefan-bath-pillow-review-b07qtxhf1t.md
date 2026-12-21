@@ -33,6 +33,9 @@ priceBox: |
   When we checked, it was $26.35. Price at the time of writing. Check Amazon for today's price.
 pubDate: 2026-12-16
 createdAt: "2026-12-16T18:05:00+08:00"
+moreGuide:
+  href: "/guides/winter-self-care-at-home-spa-picks/"
+  title: "At-Home Winter Spa & Self-Care Picks: 6 Cozy Bathroom & Bedroom Upgrades"
 ---
 
 ## Quick verdict
