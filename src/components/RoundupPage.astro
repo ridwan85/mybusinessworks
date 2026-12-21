@@ -15,6 +15,8 @@ interface Product {
     tradeoff: string;
     quick?: string;
     quickLine?: string;
+    buyIf?: string[];
+    skipIf?: string[];
 }
 
 interface Faq {
@@ -32,9 +34,10 @@ interface Props {
     heroAlt: string;
     products: Product[];
     faqs: Faq[];
+    overlooked?: { title: string; paragraphs: string[] };
 }
 
-const { crumb, h1, subtitle, lede, close, hero, heroAlt, products, faqs } = Astro.props;
+const { crumb, h1, subtitle, lede, close, hero, heroAlt, products, faqs, overlooked } = Astro.props;
 const quick = products.filter((product) => product.quick);
 const heroSize = localImageSize(hero);
 const PRICE_NOTE = 'Price at the time of writing, check Amazon for today\'s price.';
@@ -59,6 +62,13 @@ const PRICE_NOTE = 'Price at the time of writing, check Amazon for today\'s pric
     </figure>
     {lede.map((paragraph) => <p>{paragraph}</p>)}
     <p class="notice">As an Amazon Associate I earn from qualifying purchases.</p>
+
+    {overlooked && (
+        <section class="overlooked">
+            <h2>{overlooked.title}</h2>
+            {overlooked.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        </section>
+    )}
 
     <h2>Quick picks</h2>
     <ul class="quick-picks">
@@ -116,6 +126,26 @@ const PRICE_NOTE = 'Price at the time of writing, check Amazon for today\'s pric
                 />
                 <p>{product.prose}</p>
                 <p><strong>The trade-off.</strong> {product.tradeoff}</p>
+                {(product.buyIf?.length || product.skipIf?.length) && (
+                    <div class="decision-cols">
+                        {product.buyIf?.length ? (
+                            <div class="panel panel-buy">
+                                <h3>Buy it if</h3>
+                                <ul>
+                                    {product.buyIf.map((item) => <li>{item}</li>)}
+                                </ul>
+                            </div>
+                        ) : null}
+                        {product.skipIf?.length ? (
+                            <div class="panel panel-skip">
+                                <h3>Skip it if</h3>
+                                <ul>
+                                    {product.skipIf.map((item) => <li>{item}</li>)}
+                                </ul>
+                            </div>
+                        ) : null}
+                    </div>
+                )}
                 <p><a class="cta-amazon" href={product.href} rel="sponsored nofollow">Check today's price on Amazon</a></p>
                 <p><a class="review-link" href={product.reviewHref}>Read our full review</a></p>
             </section>
@@ -149,5 +179,49 @@ const PRICE_NOTE = 'Price at the time of writing, check Amazon for today\'s pric
         object-fit: cover;
         border-radius: 12px;
         max-height: 320px;
+    }
+    .decision-cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 4px 0 14px;
+    }
+    .decision-cols .panel {
+        margin: 0;
+        padding: 12px 14px 8px;
+    }
+    .decision-cols h3 {
+        margin: 0 0 8px;
+        font-size: 0.95rem;
+    }
+    .panel-buy h3 { color: #166534; }
+    .panel-skip h3 { color: #991b1b; }
+    .decision-cols ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .decision-cols li {
+        position: relative;
+        margin: 0.4em 0;
+        padding-left: 1.35em;
+    }
+    .decision-cols li::before {
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-weight: 700;
+        line-height: 1.45;
+    }
+    .panel-buy li::before {
+        content: '✓';
+        color: #166534;
+    }
+    .panel-skip li::before {
+        content: '✕';
+        color: #991b1b;
+    }
+    @media (max-width: 779px) {
+        .decision-cols { grid-template-columns: 1fr; }
     }
 </style>
