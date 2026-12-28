@@ -60,6 +60,20 @@ const articleAuthor = ogType === 'article' ? author || SITE_NAME : undefined;
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', gaId);
+          function trackAmazonClick(event) {
+            if (event.type === 'auxclick' && event.button !== 1) return;
+            const link = event.target.closest?.('a[href]');
+            if (!link || !['amazon.com', 'www.amazon.com'].includes(link.hostname)) return;
+            const tag = new URL(link.href).searchParams.get('tag');
+            if (!tag) return;
+            gtag('event', 'amazon_click', {
+              asin: link.pathname.match(/[/]dp[/]([A-Z0-9]{10})/i)?.[1] || 'search',
+              source_path: location.pathname,
+              affiliate_tag: tag
+            });
+          }
+          document.addEventListener('click', trackAmazonClick, true);
+          document.addEventListener('auxclick', trackAmazonClick, true);
         </script>
       </>
     )}
